@@ -3,10 +3,10 @@
 side = float(input("What is the length of a side of the square?: "))
 
 # calculate the value
-area = side * side
+square_area = side * side
 
 # display the value
-print(f"The area of the square is: {area:}")
+print(f"The area of the square is: {square_area:}")
 
 
 
